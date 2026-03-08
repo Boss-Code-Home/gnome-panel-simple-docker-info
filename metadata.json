@@ -1,0 +1,10 @@
+{
+  "name": "Docker Panel",
+  "description": "Simple test docker indicator",
+  "uuid": "docker-panel@local",
+  "shell-version": [
+    "46",
+    "47",
+    "48"],
+  "version": 1
+}
